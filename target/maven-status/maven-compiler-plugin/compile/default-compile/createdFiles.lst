@@ -1,0 +1,6 @@
+com\giftcard\mangement\entity\YearMonthAttributeConverter.class
+com\giftcard\mangement\repository\repository.class
+com\giftcard\mangement\entity\GiftCard.class
+com\giftcard\mangement\MangementApplication.class
+com\giftcard\mangement\repository\exception\ResourceNotFoundException.class
+com\giftcard\mangement\controller\controller.class

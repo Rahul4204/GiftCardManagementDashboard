@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/app.js"></script>
+</head>
+<body>
+	<header>
+        <h1>GiftCard Management Dashboard</h1>
+    </header>
+	<main>
+        <section id="gift">
+            <div id="generation_div">   
+                <h2>Giftcard Generation</h2>
+    <form onsubmit="event.preventDefault(); callfunction()">
+            <label for="amount" >Amount:</label>
+            <input type="number" id="amount" min="1" step="0.01" placeholder="e.g.500" required>
+            <label for="shopcode" >shopcode</label>
+            <select id="shopcode" required>
+                <option value="" disabled selected>Select shopcode</option>
+                <option value="4400">Hafeezpet(4400)</option>
+                <option value="6155">Hitec City(6155)</option>
+                <option value="8008">Nizamabad(8008)</option>
+            </select>
+            <button id="generate_btn" type="submit">Generate</button>
+            <p id="result"></p>
+        </form>
+            </div>
+            <div id="redeem_div">
+                <h2>Giftcard Redemption</h2>
+                <label for="redeem" >Card Number:</label>
+                <input type="text" id="redeem" placeholder="e.g.4400123456789" required>
+                <button id="redeem_btn" onclick="redeemcard()" type="button">Redeem</button>
+                <p id="redeem-result"></p>
+            </div>
+            <div id="validate_div">
+                <h2>Validate GiftCard</h2>
+                <label for="validate">Card Number:</label>
+                <input type="text" id="validate" placeholder="e.g.4400123456789" required>
+                <button id="validate_btn" onclick="validatecard()" type="button">Validate</button>
+                <p id="validate-result"></p>
+            </div>
+            <div id="update_div">
+                <h2>Update GiftCard</h2>
+                <label for="update-code">Code:</label>
+                <input type="text" id="update-code" placeholder="code to update">
+                <label for="update-amount">New Amount:</label>
+                <input type="number" id="update-amount" step="0.01" placeholder="e.g.150">
+                <label for="update-expire">New Expire (MM-yyyy):</label>
+                <input type="text" id="update-expire" placeholder="MM-yyyy">
+                <button id="update_btn" onclick="updatecard()" type="button">Update</button>
+            </div>
+            <div id="delete_div">
+                <h2>Delete GiftCard</h2>
+                <label for="delete-code">Code:</label>
+                <input type="text" id="delete-code" placeholder="code to delete">
+                <button id="delete_btn" onclick="deletecard()" type="button">Delete</button>
+                <p id="delete-result"></p>
+            </div>
+            <div id="giftcard-list">
+                <h2>GiftCards Available</h2>
+                <button id="list_btn" onclick="listcards()" type="button">List GiftCards</button>
+                <div id="list-result" aria-live="polite"></div>
+            </div>
+        </section>
+    </main>
+	<footer>
+        <p>Satisfaction is Success</p>
+    </footer>
+</body>
+</html>
